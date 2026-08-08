@@ -1,0 +1,6 @@
+{
+  "name": "TIWELLA ERP",
+  "description": "TIWELLA ERP - Sistema de Gestão Empresarial Completo com Vendas & POS, Inventário, Clientes, Financeiro, RH, Comissões e Relatórios Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
